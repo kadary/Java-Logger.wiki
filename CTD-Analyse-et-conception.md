@@ -7,6 +7,13 @@
 
 ## 3. Diagramme des classes
 
+Ci-dessus, un diagramme général de l'ensemble du projet comprenant tous les packages et leurs classes.
+ 
+![Diagramme général des packages](http://i58.tinypic.com/25gs66o.png)
+
+Les diagrammes suivants correspondent à un diagramme par package : 
+
+
 ## 4. Diagrammes dynamiques
 
 ## 5. Spécificités techniques
