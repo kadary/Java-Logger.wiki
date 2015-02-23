@@ -19,14 +19,21 @@ Par défaut le Java Logger écrit dans ka console de l'IDE et dans un fichier lo
 
 Au début d'une classe existante, insérez ce code :
 
-`// Java code
-LogManager logMgtA= new LogManager();
-Logger logA = logTMgtA.getLogger();`
+```java
+LogManager logMgtA = new LogManager();
+Logger logA = logTMgtA.getLogger();
+```
 
 Pour une méthode nécessitant un suivi de log :
 
-`logA.info("Connection to prod3.edu database");`
+```java
+logA.info("Connection to prod3.edu database");
+```
 
 Vous devriez obtenir ceci dans votre console
 
-`23-02-15 15:20:46 | com.esiea.tp.FirstExample    | INFO  | Connection to prod3.edu database`
+```php
+23-02-15 15:00:00 | com.edu.tp.FirstExample    | INFO  | Connection to prod3.edu database
+```
+
+Et vous devriez obtenir un fichier de log dans un nouveau répertoire à la racine de votre projet.
