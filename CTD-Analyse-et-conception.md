@@ -12,9 +12,9 @@ Ci-dessus, un diagramme général de l'ensemble du projet comprenant tous les pa
 ![Diagramme général des packages](http://i58.tinypic.com/23wtm9y.jpg)
 
 javaLogger
->>>>>>>>>> core, modules
->>>>>>>>>>>>>>>>>>>>>>>> config, output
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> handler, formater
+========== core, modules
+======================== config, output
+======================================= handler, formater
 
 Les diagrammes suivants correspondent à un diagramme par package : 
 
