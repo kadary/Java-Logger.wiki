@@ -18,9 +18,15 @@ javaLogger
 
 Les diagrammes suivants correspondent à un diagramme par package : 
 
-Package config : 
-![Diagramme général des packages](http://oi58.tinypic.com/nwzrjk.jpg)
+* Package core : 
+![Diagramme du package core](http://oi58.tinypic.com/nwzrjk.jpg)
 
+* Package config : 
+![Diagramme du package config](http://i58.tinypic.com/15n7ujl.png)
+
+* Package handler : 
+
+* Package formater : 
 
 ## 4. Diagrammes dynamiques
 
