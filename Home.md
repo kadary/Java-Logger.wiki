@@ -9,12 +9,12 @@ Ce que vous trouverez sur ce wiki :
 
 **Documentation d'utilisation**
 
-1. [Premiers pas et exemples](../DOC-Premiers-pas-et-exemples)
-2. [Fichier de configuration](../DOC-Fichier-de-configuration)
-3. [Configuration dans Java](../DOC-Configuration-dans-Java)
+1. [Premiers pas et exemples](https://github.com/demkada/Java-Logger/wiki/DOC-Premiers-pas-et-exemples)
+2. [Fichier de configuration](https://github.com/demkada/Java-Logger/wiki/DOC-Fichier-de-configuration)
+3. [Configuration dans Java](https://github.com/demkada/Java-Logger/wiki/DOC-Configuration-dans-Java)
 
 **Document de conception**
 
-1. [Présentation générale](../CTD-Présentation-générale)
-2. [Analyse et conception](../CDT-Analyse-et-conception)
-3. [Développement](../CDT-Developpement)
+1. [Présentation générale](https://github.com/demkada/Java-Logger/wiki/CTD-Présentation-générale)
+2. [Analyse et conception](https://github.com/demkada/Java-Logger/wiki/CDT-Analyse-et-conception)
+3. [Développement](https://github.com/demkada/Java-Logger/wiki/CDT-Developpement)
