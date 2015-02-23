@@ -13,9 +13,9 @@ Ci-dessus, un diagramme général de l'ensemble du projet comprenant tous les pa
 
 javaLogger
 >> core
->> modules
->>>> config
->>>> output
+>>> modules
+>>>>> config
+>>>>>> output
 >>>>>> handler, formater
 
 Les diagrammes suivants correspondent à un diagramme par package : 
