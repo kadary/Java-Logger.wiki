@@ -1,8 +1,32 @@
 Pour utiliser rapidement le Java Logger, vous devez suivre cette procédure dans votre IDE - Environnement de développement. Dans cette documentation, **Eclipse sera utilisé comme IDE** d'exemple.
 
-### Prérequis dans votre projet
+#### Téléchargez la dernière release
 
-**Importation de la librairie**
+https://github.com/demkada/Java-Logger/releases
 
-Sur le nom de votre projet Java, clic droit > Build Path > Add External Archives...
+Récupérez uniquement les deux fichiers _java-logger-X.x.jar_ et _javaLogger.properties_
+
+#### Prérequis dans votre projet
+
+Sur le nom de votre projet Java, faites un clic droit > Build Path > Add External Archives...
 Choisissez la librairie _java-logger-X.x.jar_ sur votre ordinateur
+
+Copiez le fichier de configuration _javaLogger.properties_ à la racine de votre projet au même niveau que les répertoires _bin_ et _src_.
+
+#### Exemple d'utilisation
+
+Par défaut le Java Logger écrit dans ka console de l'IDE et dans un fichier log.
+
+Au début d'une classe existante, insérez ce code :
+
+`// Java code
+LogManager logMgtA= new LogManager();
+Logger logA = logTMgtA.getLogger();`
+
+Pour une méthode nécessitant un suivi de log :
+
+`logA.info("Connection to prod3.edu database");`
+
+Vous devriez obtenir ceci dans votre console
+
+`23-02-15 15:20:46 | com.esiea.tp.FirstExample    | INFO  | Connection to prod3.edu database`
