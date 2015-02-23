@@ -24,16 +24,17 @@ LogManager logMgtA = new LogManager();
 Logger logA = logTMgtA.getLogger();
 ```
 
-Pour une méthode nécessitant un suivi de log :
+Pour une méthode nécessitant un suivi :
 
 ```java
+// Niveau de log INFO (très verbeux)
 logA.info("Connection to prod3.edu database");
 ```
 
 Vous devriez obtenir ceci dans votre console
 
 ```php
-23-02-15 15:00:00 | com.edu.tp.FirstExample    | INFO  | Connection to prod3.edu database
+23-02-15 15:00:00 | com.edu.tp   | INFO  | Connection to prod3.edu db
 ```
 
 Et vous devriez obtenir un fichier de log dans un nouveau répertoire à la racine de votre projet.
