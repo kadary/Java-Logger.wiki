@@ -1,1 +1,0 @@
-DOC \ Configuration dans Java
