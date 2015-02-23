@@ -1,7 +1,23 @@
 ## 1. Cas et scénarios d’utilisation
 
-•	Cas 1
-•	Cas 2
+* Cas 1 : 
+Nom : Emettre des messages de suivi de programme
+
+Acteur(s) : Développeur
+
+Description : L'émission des messages du catalogue doit être possible pour un client ainsi que pour les commerciaux de l’entreprise.
+
+Pré-conditions : L’utilisateur doit être authentifié en tant que client ou commercial (Cas d’utilisation « S’authentifier » – package « Authentification »)
+Démarrage : L’utilisateur a demandé la page « Consultation catalogue »
+
+* Cas 2 : 
+Nom : 
+Acteur(s) : 
+
+Description : 
+
+Pré-conditions : L’utilisateur doit être authentifié en tant que client ou commercial (Cas d’utilisation « S’authentifier » – package « Authentification »)
+Démarrage : L’utilisateur a demandé la page « Consultation catalogue »
 
 ## 2. Modèle conceptuel des données
 
