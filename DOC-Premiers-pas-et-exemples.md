@@ -15,7 +15,7 @@ Copiez le fichier de configuration _javaLogger.properties_ à la racine de votre
 
 #### Exemple d'utilisation
 
-Par défaut le Java Logger écrit dans ka console de l'IDE et dans un fichier log.
+Par défaut le Java Logger écrit dans la console de l'IDE et dans un fichier log.
 
 Au début d'une classe existante, insérez ce code :
 
@@ -38,3 +38,7 @@ Vous devriez obtenir ceci dans votre console
 ```
 
 Et vous devriez obtenir un fichier de log dans un nouveau répertoire à la racine de votre projet.
+
+#### Suite : Personnaliser le logger
+
+https://github.com/demkada/Java-Logger/wiki/DOC-Fichier-de-configuration
