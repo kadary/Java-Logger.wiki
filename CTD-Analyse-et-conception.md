@@ -1,28 +1,26 @@
 ## 1. Cas et scénarios d’utilisation
 
 * Cas 1 : 
-Nom : Emettre des messages de suivi de programme
 
+Nom : Emettre des messages de suivi de programme
 Acteur(s) : Développeur
 
-Description : L'émission des messages du catalogue doit être possible pour un client ainsi que pour les commerciaux de l’entreprise.
+Description : L'émission des messages doit être possible pour le développeur en important le framework.
+Pré-conditions : L’utilisateur doit télécharger le framework au préalable.
 
-Pré-conditions : L’utilisateur doit être authentifié en tant que client ou commercial (Cas d’utilisation « S’authentifier » – package « Authentification »)
-Démarrage : L’utilisateur a demandé la page « Consultation catalogue »
+Démarrage : L’utilisateur importe le package du framework lors de son développement
 
 * Cas 2 : 
 Nom : 
 Acteur(s) : 
 
 Description : 
-
-Pré-conditions : L’utilisateur doit être authentifié en tant que client ou commercial (Cas d’utilisation « S’authentifier » – package « Authentification »)
-Démarrage : L’utilisateur a demandé la page « Consultation catalogue »
+Pré-conditions :
+Démarrage : 
 
 ## 2. Modèle conceptuel des données
 
 ## 3. Diagramme des classes
-
 Ci-dessus, un diagramme général de l'ensemble du projet pour avoir un aperçu de tous les packages existants :
 ![Diagramme général des packages](http://i58.tinypic.com/23wtm9y.jpg)
 
@@ -41,7 +39,6 @@ Les diagrammes suivants correspondent à un diagramme détaillée et lisible par
 ![formater](https://cloud.githubusercontent.com/assets/9051428/6347066/37e227a2-bc15-11e4-9a2a-0b56261f9a9e.png)
 
 ## 4. Spécificités techniques
-
 Logiciels utilisés : 
 * modélisation : Visual Paradigm
 * développement : eclipse
