@@ -29,6 +29,9 @@ Ci-dessus, un diagramme général de l'ensemble du projet comprenant tous les pa
 
 Les diagrammes suivants correspondent à un diagramme par package : 
 
+* Diagramme général version exporté de Visual Paradigm : 
+![Diagramme général des packages](http://postimg.org/image/4ggpqgcoh/)
+
 * Package core : 
 ![Diagramme du package core](http://oi58.tinypic.com/nwzrjk.jpg)
 
