@@ -7,7 +7,7 @@ Ce que vous trouverez sur ce wiki :
 
 ## Sommaire
 
-**Documentation d'utilisation**
+**Installation & utilisation**
 
 1. [Premiers pas et exemples](https://github.com/demkada/Java-Logger/wiki/DOC-Premiers-pas-et-exemples)
 2. [Fichier de configuration](https://github.com/demkada/Java-Logger/wiki/DOC-Fichier-de-configuration)
