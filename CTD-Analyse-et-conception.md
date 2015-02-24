@@ -34,11 +34,11 @@ V2
 
 Les diagrammes suivants correspondent à un diagramme par package : 
 
-* Package core [(Taille réelle)](https://cloud.githubusercontent.com/assets/9051428/6347064/36395cae-bc15-11e4-89c6-1f9305d47771.png) : 
+* [Package core](https://github.com/demkada/Java-Logger/tree/master/src/project/architecture/javaLogger/core) [(Taille réelle)](https://cloud.githubusercontent.com/assets/9051428/6347064/36395cae-bc15-11e4-89c6-1f9305d47771.png) : 
 ![core](https://cloud.githubusercontent.com/assets/9051428/6347064/36395cae-bc15-11e4-89c6-1f9305d47771.png)
 ![Diagramme du package core](http://oi58.tinypic.com/nwzrjk.jpg)
 
-* Package config [(Taille réelle)](https://cloud.githubusercontent.com/assets/9051428/6347060/32974322-bc15-11e4-99cd-6c7604d00a55.png) :
+* [Package config](https://github.com/demkada/Java-Logger/tree/master/src/project/architecture/javaLogger/config) [(Taille réelle)](https://cloud.githubusercontent.com/assets/9051428/6347060/32974322-bc15-11e4-99cd-6c7604d00a55.png) :
 ![config](https://cloud.githubusercontent.com/assets/9051428/6347060/32974322-bc15-11e4-99cd-6c7604d00a55.png)
 ![Diagramme du package config](http://i58.tinypic.com/15n7ujl.png) :
 
