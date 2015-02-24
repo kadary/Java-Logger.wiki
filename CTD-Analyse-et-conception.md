@@ -47,8 +47,8 @@ Les diagrammes suivants correspondent à un diagramme par package :
 ![Diagramme du package handler](http://i61.tinypic.com/nboej9.png)
 
 * Package formater : 
-![formater](https://cloud.githubusercontent.com/assets/9051428/6347066/37e227a2-bc15-11e4-9a2a-0b56261f9a9e.png)
-![Diagramme du package formater](http://i57.tinypic.com/2hdr8tw.png)
+[Diagramme Formater](![formater](https://cloud.githubusercontent.com/assets/9051428/6347066/37e227a2-bc15-11e4-9a2a-0b56261f9a9e.png))
+
 
 ## 4. Diagrammes dynamiques
 
