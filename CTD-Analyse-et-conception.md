@@ -23,11 +23,10 @@ Démarrage : L’utilisateur a demandé la page « Consultation catalogue »
 
 ## 3. Diagramme des classes
 
-Ci-dessus, un diagramme général de l'ensemble du projet comprenant tous les packages et leurs classes.
-
+Ci-dessus, un diagramme général de l'ensemble du projet pour avoir un aperçu de tous les packages existants :
 ![Diagramme général des packages](http://i58.tinypic.com/23wtm9y.jpg)
 
-Les diagrammes suivants correspondent à un diagramme par package : 
+Les diagrammes suivants correspondent à un diagramme détaillée et lisible par package : 
 
 * [Package core](https://github.com/demkada/Java-Logger/tree/master/src/project/architecture/javaLogger/core) [(Taille réelle)](https://cloud.githubusercontent.com/assets/9051428/6347064/36395cae-bc15-11e4-89c6-1f9305d47771.png) : 
 ![core](https://cloud.githubusercontent.com/assets/9051428/6347064/36395cae-bc15-11e4-89c6-1f9305d47771.png)
@@ -41,8 +40,8 @@ Les diagrammes suivants correspondent à un diagramme par package :
 * [Package formater](https://github.com/demkada/Java-Logger/tree/master/src/project/architecture/javaLogger/modules/output/formater) [(Taille réelle)](https://cloud.githubusercontent.com/assets/9051428/6347066/37e227a2-bc15-11e4-9a2a-0b56261f9a9e.png) : 
 ![formater](https://cloud.githubusercontent.com/assets/9051428/6347066/37e227a2-bc15-11e4-9a2a-0b56261f9a9e.png)
 
+## 4. Spécificités techniques
 
-## 4. Diagrammes dynamiques
-
-## 5. Spécificités techniques
-Matériel utilisé…
+Logiciels utilisés : 
+* modélisation : Visual Paradigm
+* développement : eclipse
