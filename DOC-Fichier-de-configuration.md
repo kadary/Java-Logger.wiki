@@ -1,4 +1,5 @@
 La release actuelle du Java Logger permet d'écrire l'ensemble des logs dans un fichier texte en local.
+Une prochaine release intégrera la sauvegarde des messages de logs dans une base de donées.
 
 ### Fichier texte _properties_
 
@@ -8,9 +9,6 @@ Exemple de paramètres
 ```php
 # Activation du fichier de log
 FileHandler=true
-
-# Emplacement du fichier de log
-LogFilePath=C:/logs/javaLogger.log
 ```
 
 **Configuration par défaut**
@@ -49,20 +47,25 @@ Separator=|
 
 Vous pouvez créer plusieurs configurations que vous pourrez instancier par leur nom dans votre code.
 
-en cours...
+1. Choisissez un nom de logger (instance)
+2. Vus pouvez choisir de changer un paramètre ou plusieurs au choix. Dans tous les cas si un paramètre n'est pas renseigné, le paramètre correspondant dans la configuration par défaut sera utilisé.
+
+Comme exemple nous allons créer deux loggers, **module1** et **module2** :
 
 ```php
-# Instance(s) de configuration
+# 1. Instance de configuration
 loggers=module1,module2
 
-#
-module1.Name=fr.esiea.JavaLogger
-module1.Level=WARN
-module1.Handlers=project.architecture.javaLogger.modules.output.handler.ConsoleHandler, module1.architecture.javaLogger.modules.output.handler.FileHandler
-module1.LogFilePath=D:/logs/log_esiea.log
-module1.LogFileSize=3
-module1.Formater=project.architecture.javaLogger.modules.output.formater.DefaultFormater
+# 2. Exemple de paramètres personnalisés
+module1.Name=fr.projetA.JavaLogger
+module1.LogFilePath=/home/projet1/logs/log_esiea.log
+module1.LogFileSize=25
+
+module2.Level=ERROR
+module2.Separator=*
 ```
+
+***
 
 **Détails sur la rotation des fichiers de log**
 
