@@ -5,7 +5,7 @@ Une prochaine release intégrera la sauvegarde des messages de logs dans une bas
 
 La configuration est stockée dans un fichier texte _javaLogger.properties_ avec des couples clé/valeur.
 
-Exemple de paramètres
+Exemple de paramètre
 ```php
 # Activation du fichier de log
 FileHandler=true
@@ -61,9 +61,12 @@ module1.Name=fr.projetA.JavaLogger
 module1.LogFilePath=/home/projet1/logs/log_esiea.log
 module1.LogFileSize=25
 
-module2.Level=ERROR
-module2.Separator=*
+module2.Level=ERROR // Seul les messages d'erreurs seront affichés
 ```
+
+#### Suite : Configurer dans votre code Java
+
+https://github.com/demkada/Java-Logger/wiki/DOC-Configuration-dans-Java
 
 ***
 
