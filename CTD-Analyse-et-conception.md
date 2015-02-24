@@ -24,25 +24,31 @@ Démarrage : L’utilisateur a demandé la page « Consultation catalogue »
 ## 3. Diagramme des classes
 
 Ci-dessus, un diagramme général de l'ensemble du projet comprenant tous les packages et leurs classes.
- 
+
+V1
 ![Diagramme général des packages](http://i58.tinypic.com/23wtm9y.jpg)
+V2
+![Diagramme général des packages](http://s8.postimg.org/dbhk0z1h1/Class_Diagram1.jpg)
+
+
 
 Les diagrammes suivants correspondent à un diagramme par package : 
 
-* Diagramme général version exporté de Visual Paradigm : 
-![Diagramme général des packages](http://s8.postimg.org/dbhk0z1h1/Class_Diagram1.jpg)
-
 * Package core : 
+![Diagramme du package core](http://oi58.tinypic.com/nwzrjk.jpg)
 ![Diagramme du package core](http://oi58.tinypic.com/nwzrjk.jpg)
 
 * Package config : 
 ![Diagramme du package config](http://i58.tinypic.com/15n7ujl.png)
+![Diagramme du package config](http://i58.tinypic.com/15n7ujl.png)
 
 * Package handler : 
-![Diagramme du package config](http://i61.tinypic.com/nboej9.png)
+![Diagramme du package handler](http://i61.tinypic.com/nboej9.png)
+![Diagramme du package handler](http://i61.tinypic.com/nboej9.png)
 
 * Package formater : 
-![Diagramme du package config](http://i57.tinypic.com/2hdr8tw.png)
+![Diagramme du package formater](http://i57.tinypic.com/2hdr8tw.png)
+![Diagramme du package formater](http://i57.tinypic.com/2hdr8tw.png)
 
 ## 4. Diagrammes dynamiques
 
