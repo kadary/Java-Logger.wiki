@@ -1,4 +1,4 @@
-[**Retour au sommaire (home)**](https://github.com/demkada/Java-Logger/wiki)
+[Retour au sommaire](https://github.com/demkada/Java-Logger/wiki)
 
 ***
 
