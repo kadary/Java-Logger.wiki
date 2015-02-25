@@ -6,13 +6,14 @@
 
 * [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* [Level](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode) 
+* [Level](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Level.java) : Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode) 
 
-* [LogManager](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Comme son nom l'indique, cette classe permet de gérer un 'logger'. Ceci est une classe qui permet l'interaction entre les autres classes.
+* [LogManager](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/LogManager.java) : Comme son nom l'indique, cette classe permet de gérer un 'logger'. Ceci est une classe qui permet l'interaction entre les autres classes.
 
-* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
+* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/DefaultLogger.java) : 
 
-* [Logger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : C'est une interface qui permettra de redéfinir à l'avenir des 'loggers' spécifiques qui à la base devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
+* [Logger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Logger.java) : C'est une interface qui permettra de redéfinir à l'avenir des 'loggers' spécifiques qui à la base devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
+
 
 
 
@@ -23,7 +24,7 @@
 
 * [DefaultConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* [Key] : 
+* [Key]https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
 
 
