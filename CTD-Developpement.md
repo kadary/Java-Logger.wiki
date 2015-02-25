@@ -6,7 +6,8 @@
 
 * [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* [Level](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Level.java) : Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode) 
+* [Level]((https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Level.java)) :
+ Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode)
 
 * [LogManager](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/LogManager.java) : Comme son nom l'indique, cette classe permet de gérer un 'logger'. Ceci est une classe qui permet l'interaction entre les autres classes.
 
