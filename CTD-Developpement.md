@@ -1,52 +1,52 @@
 ## 1. Liste des classes et rôle
 
-* AbstractLevel : Ceci est une classe abstraite mère servant de modèle pour la classe Level.
+* [AbstractLevel](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLevel.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Level.
 
-* AbstractLogger : Cette classe est une classe abstraite mère étant le modèle pour la classe Logger.
+* [AbstractLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Cette classe est une classe abstraite mère étant le modèle pour la classe Logger.
 
-* DefaultLogger : 
+* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* Level : Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode) 
+* [Level](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode) 
 
-* LogManager : Comme son nom l'indique, cette classe permet de gérer un 'logger'. Ceci est une classe qui permet l'interaction entre les autres classes.
+* [LogManager](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Comme son nom l'indique, cette classe permet de gérer un 'logger'. Ceci est une classe qui permet l'interaction entre les autres classes.
 
-* DefaultLogger : 
+* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* Logger : C'est une interface qui permettra de redéfinir à l'avenir des 'loggers' spécifiques qui à la base devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
-
-
-
-
-* AbstractConfigurator : 
-
-* Configurator : 
-
-* DefaultConfigurator : 
-
-* Key : 
+* [Logger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : C'est une interface qui permettra de redéfinir à l'avenir des 'loggers' spécifiques qui à la base devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
 
 
 
 
-* AbstractFormater : 
+* [AbstractConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* DefaultFormater : 
+* [Configurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* Formater : 
+* [DefaultConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
+
+* [Key] : 
 
 
 
-* AbstractHandler : 
 
-* ConsoleHandler : Ceci est une classe gérant l'affichage des logs en console.
+* [AbstractFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* DataBaseHandler : Ceci est une classe gérant les logs depuis une base de données (Non réalisé).
+* [DefaultFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* FileHandler : Ceci est une classe gérant les logs au format de fichier (type .log rotatif).
+* [Formater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
-* Handler : Ceci est une interface qui possèdent les méthodes obligatoire qui devront apparaître dans les classes de gestion de logs (suivant les nouvelles cibles).
 
-* Printer : Ceci est une interface
+
+* [AbstractHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
+
+* [ConsoleHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Ceci est une classe gérant l'affichage des logs en console.
+
+* [DataBaseHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Ceci est une classe gérant les logs depuis une base de données (Non réalisé).
+
+* [FileHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Ceci est une classe gérant les logs au format de fichier (type .log rotatif).
+
+* [Handler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Ceci est une interface qui possèdent les méthodes obligatoire qui devront apparaître dans les classes de gestion de logs (suivant les nouvelles cibles).
+
+* [Printer](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Ceci est une interface
 
 
 
