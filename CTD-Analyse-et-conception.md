@@ -19,8 +19,7 @@ Pré-conditions :
 Démarrage : 
 
 ## 2. Modèle conceptuel des données
-
-![mcd](https://cloud.githubusercontent.com/assets/9051428/6380918/a6fa56ae-bd3d-11e4-9ae6-5d0c1c3804b2.png)
+![modele_conceptuel_donnees](https://cloud.githubusercontent.com/assets/9051428/6380942/cdd090fe-bd3d-11e4-88e0-db3afc8803e1.png)
 
 ## 3. Diagramme des classes
 Ci-dessus, un diagramme général de l'ensemble du projet pour avoir un aperçu de tous les packages existants :
