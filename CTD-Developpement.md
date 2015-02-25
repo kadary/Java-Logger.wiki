@@ -1,8 +1,8 @@
 ## 1. Liste des classes et rôle
 
-* AbstractLevel : Ceci est une classe mère servant de modèle pour la classe Level
+* AbstractLevel : Ceci est une classe abstraite mère servant de modèle pour la classe Level.
 
-* AbstractLogger : 
+* AbstractLogger : Cette classe est une classe abstraite mère étant le modèle pour la classe Logger.
 
 * DefaultLogger : 
 
