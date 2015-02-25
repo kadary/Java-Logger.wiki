@@ -1,17 +1,15 @@
 ## 1. Cas et scénarios d’utilisation
 
 * Cas 1 : 
-
 Nom : Emettre des messages de suivi de programme
 Acteur(s) : Développeur
-
 Description : L'émission des messages doit être possible pour le développeur en important le framework.
 Pré-conditions : L’utilisateur doit télécharger le framework au préalable.
-
 Démarrage : L’utilisateur importe le package du framework lors de son développement
 
 * Cas 2 : 
 Nom : 
+
 Acteur(s) : 
 
 Description : 
