@@ -1,5 +1,6 @@
 ## 1. Liste des classes et rôle
 
+### Package core:
 * [AbstractLevel](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLevel.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Level.
 
 * [AbstractLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Cette classe est une classe abstraite mère étant le modèle pour la classe Logger.
@@ -15,10 +16,7 @@
 
 * [Logger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Logger.java) : C'est une interface qui permettra de redéfinir à l'avenir des 'loggers' spécifiques qui à la base devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
 
-
-
-
-
+### Package config:
 * [AbstractConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
 * [Configurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
@@ -29,6 +27,7 @@
 
 
 
+### Package formater:
 
 * [AbstractFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
@@ -37,7 +36,7 @@
 * [Formater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
 
-
+### Package handler:
 * [AbstractHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
 
 * [ConsoleHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Ceci est une classe gérant l'affichage des logs en console.
