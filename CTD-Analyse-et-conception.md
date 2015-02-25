@@ -1,20 +1,30 @@
 ## 1. Cas et scénarios d’utilisation
 
 * Cas 1 : 
+
 Nom : Emettre des messages de suivi de programme
+
 Acteur(s) : Développeur
+
 Description : L'émission des messages doit être possible pour le développeur en important le framework.
+
 Pré-conditions : L’utilisateur doit télécharger le framework au préalable.
+
 Démarrage : L’utilisateur importe le package du framework lors de son développement
 
+
 * Cas 2 : 
+
 Nom : 
 
 Acteur(s) : 
 
 Description : 
-Pré-conditions :
+
+Pré-conditions : 
+
 Démarrage : 
+
 
 ## 2. Modèle conceptuel des données
 ![mcd1](https://cloud.githubusercontent.com/assets/9051428/6380973/14bd545c-bd3e-11e4-85ba-ccdfb80d0159.png)
