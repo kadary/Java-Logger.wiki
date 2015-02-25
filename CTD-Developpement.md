@@ -1,5 +1,10 @@
 ## 1. Liste des classes et rôle
 
+L'architecture pour chaque classe concrète est telle que : 
+>> Interface
+>>>> Classe abstraite
+>>>>>> Classe concrète
+
 ### Package core:
 * [AbstractLevel](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLevel.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Level.
 
