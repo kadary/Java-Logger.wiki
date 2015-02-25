@@ -4,7 +4,7 @@
 
 * [AbstractLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : Cette classe est une classe abstraite mère étant le modèle pour la classe Logger.
 
-* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractLogger.java) : 
+* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/DefaultLogger.java) : 
 
 * [Level]((https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Level.java)) :
  Cette classe décrit le mode d'un log (informative, avertissant, erreur, trace ou debug mode)
