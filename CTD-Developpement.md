@@ -17,27 +17,27 @@ L'architecture pour chaque classe concrète est telle que :
 
 * [LogManager](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/LogManager.java) : Comme son nom l'indique, cette classe permet de gérer un 'logger'. Ceci est une classe qui permet l'interaction entre les autres classes.
 
-* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/DefaultLogger.java) : 
+* [DefaultLogger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/DefaultLogger.java) : C'est une classe de type Logger concrète et celle qui sera employé par défaut.
 
-* [Logger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Logger.java) : C'est une interface qui permettra de redéfinir à l'avenir des 'loggers' spécifiques qui à la base devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
+* [Logger](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Logger.java) : C'est une interface qui définit les caractéristiques nécessaires à un logger, qui devront parser le fichier de configuration pour entre autre déterminer le niveau de logs à émettre.
 
 ### Package config:
 * [AbstractConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/AbstractConfigurator.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Configurator.
 
-* [Configurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/Configurator.java) : 
+* [Configurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/Configurator.java) : C'est une interface qui permettra de redéfinir à l'avenir des 'configurateurs' qui devront offrir la possibilité à l'utilisateur de modifier le fichier de configuration.
 
-* [DefaultConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/DefaultConfigurator.java) : 
+* [DefaultConfigurator](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/DefaultConfigurator.java) : Ceci est un exemple de classe de configurateur qui sera utilisé de base dans le projet.
 
-* [Key](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/Key.java) : 
+* [Key](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/config/Key.java) : C'est une énumération de toutes les valeurs possibles que peut prendre un niveau de log, le type de destination(fichier,base,etc..) et le format du log(avec date, sans date, avec niveau, etc..).
 
 
 ### Package formater:
 
 * [AbstractFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formaterAbstractFormater.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Formater.
 
-* [DefaultFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formater/DefaultFormater.java) : 
+* [DefaultFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formater/DefaultFormater.java) : C'est la classe concrète DefaultFormater qui est utilisé comme formateur pour nos exemples (avec le séparateur '|' entre chaque entité d'un même message).
 
-* [Formater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formater/Formater.java) : 
+* [Formater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formater/Formater.java) : C'est une interface qui définit la base d'un formateur qui est censé gérer la 'mise en page' du message à afficher/écrire.
 
 
 ### Package handler:
