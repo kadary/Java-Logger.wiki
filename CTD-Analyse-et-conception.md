@@ -1,5 +1,8 @@
 ## 1. Cas et scénarios d’utilisation
 
+Voici un schéma qui reprends ce que le développeur doit pouvoir faire avec notre framework : 
+![scheme](https://cloud.githubusercontent.com/assets/9051428/6381135/2bd4b706-bd3f-11e4-87e8-edb4742e3ea8.png)
+
 * Cas 1 : 
 
 Nom : Emettre des messages de suivi de programme
@@ -10,20 +13,20 @@ Description : L'émission des messages doit être possible pour le développeur 
 
 Pré-conditions : L’utilisateur doit télécharger le framework au préalable.
 
-Démarrage : L’utilisateur importe le package du framework lors de son développement
+Démarrage : L’utilisateur importe le package du framework lors de son développement et doit définir dans le fichier des propriétés (les informations tel que le niveau de log, la destination des logs, etc..).
 
 
 * Cas 2 : 
 
-Nom : 
+Nom : Configurer le framework
 
-Acteur(s) : 
+Acteur(s) : Développeur
 
-Description : 
+Description : C'est la possibilité pour le développeur à l'avenir de pouvoir rajouter la gestion d'autres cibles par exemple.
 
-Pré-conditions : 
+Pré-conditions : Etendre la classe qui se charge des cibles.
 
-Démarrage : 
+Démarrage : -
 
 
 ## 2. Modèle conceptuel des données
