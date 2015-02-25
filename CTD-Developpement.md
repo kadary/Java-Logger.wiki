@@ -56,3 +56,8 @@ L'architecture pour chaque classe concrète est telle que :
 
 
 CONCLUSION
+Nous avons pu développer dans les temps, toutes les fonctionnalités pour répondre aux besoins énoncés. A noter, que la gestion de base de données pour les logs n'a pas été implémenter. Néanmoins, l'architecture du framework a été fait de telle sorte que l'on puisse le rajouter ! 
+
+Merci de le partager, et nous faire part d'éventuelles anomalies.
+
+Et maintenant à vous de jouer ;)
