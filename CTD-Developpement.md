@@ -28,25 +28,25 @@
 
 ### Package formater:
 
-* [AbstractFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractFormater.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Formater.
+* [AbstractFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formaterAbstractFormater.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Formater.
 
-* [DefaultFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/DefaultFormater.java) : 
+* [DefaultFormater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formater/DefaultFormater.java) : 
 
-* [Formater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Formater.java) : 
+* [Formater](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/formater/Formater.java) : 
 
 
 ### Package handler:
-* [AbstractHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/AbstractHandler.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Handler.
+* [AbstractHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/handler/AbstractHandler.java) : Ceci est une classe abstraite mère servant de modèle pour la classe Handler.
 
-* [ConsoleHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/ConsoleHandler.java) : Ceci est une classe gérant l'affichage des logs en console.
+* [ConsoleHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/handler/ConsoleHandler.java) : Ceci est une classe gérant l'affichage des logs en console.
 
-* [DataBaseHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/DataBaseHandler.java) : Ceci est une classe gérant les logs depuis une base de données (Non réalisé).
+* [DataBaseHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/handler/DataBaseHandler.java) : Ceci est une classe gérant les logs depuis une base de données (Non réalisé).
 
-* [FileHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/FileHandler.java) : Ceci est une classe gérant les logs au format de fichier (type .log rotatif).
+* [FileHandler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/handler/FileHandler.java) : Ceci est une classe gérant les logs au format de fichier (type .log rotatif).
 
-* [Printer](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Printer.java) : Ceci est une interface qui possèdent les méthodes obligatoire qui devront apparaître dans les classes de gestion de logs (suivant les nouvelles cibles).
+* [Handler](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/handler/Handler.java) : Ceci est une interface qui possèdent les méthodes obligatoire qui devront apparaître dans les classes de gestion de logs (suivant les nouvelles cibles).
 
-* [Printer](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/core/Printer.java) : Ceci est une interface
+* [Printer](https://github.com/demkada/Java-Logger/blob/master/src/project/architecture/javaLogger/modules/output/handler/Printer.java) : Ceci est une interface
 
 
 
