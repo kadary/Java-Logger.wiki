@@ -33,6 +33,8 @@ logger.addHandler(new FileHandler("D:/JavaLogger/log.log", 5)); //pour ajouter l
 logger.setFormater(new DefaultFormater()); //Ajouter un formater au logger
 logger.setLevel(Level.INFO); //Spécifier le niveau d'information du logger (TRACE > ERROR > DEBUG > WARM > INFO)
 ```
+Si aucune personnalisation spéfiphique n'a été définie pour un logger (A travers le fichier de configuration ou par programmation) ce sont les valeurs présentes dans la section "Framework Default configuration" du fichier de configuration qui seront utilisé pour ce logger.
+ 
 Il est à noter que vous pouvez créer vos propres formaterus de messages et vos propres cibles sans même avoir besoin du code source de JavaLogger:
 Pour La cible, il suffit d'heriter de la classe AbstractHandler et pour le formateur il suffit juste d'heriter votre nouveau formateur de la classe AbstractFormater.
 Une fois heriter, implémentez les différentes methodés imposées et configurer vos loggers avec vos nouvelles classes. (Magique non!)
